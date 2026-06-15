@@ -1,0 +1,233 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} */
+body{
+    background-color: #0d1020;
+    font-family: Arial, sans-serif;
+}   
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    background-color: rgba(0, 0, 128, 0.189);
+    margin: auto;
+}
+.container ul li {
+    display: flex;
+    list-style: none;
+    padding: 40px 80px;
+    gap: 40px;
+}
+ul li a {
+    color: white;
+    text-decoration: none;
+}
+.btn{
+    width:100px ;
+    height: 40px;
+    background-color: aqua;
+    border: none;
+    border-radius: 7px;
+}
+.hero{
+    text-align: center;
+    margin-top: 70px;
+    background: linear-gradient();
+    background-image: url("image.unsplash.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    
+}
+.hero-content h1{
+    color: white;
+    font-weight: bold;
+}
+.hero-content p {
+    color: white;
+}
+.hero-content button{
+    width: 170px;
+    height: 40px;
+    margin: 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: orangered;
+    color: white;
+}
+.about{
+    text-align: center;
+    margin-top: 50px;
+}
+.about-content h2 {
+    color: white;
+    font-size: 30px;
+}
+.about-content p {
+    color: white;
+}
+.features{
+    width: 80%;
+    display: grid;
+    margin-left: 70px;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+}
+.card{
+    background-color: #1f2937;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+.card h3{
+    font-size: 18px;
+    color: white;
+    font-weight: bold;
+}
+.card p{
+    color: #d1d5db;
+    line-height: 1.6;
+}
+.card2{
+    text-align: center;
+    margin-top: 50px;
+}
+.about h4{
+    color: white;
+    font-size: 20px;
+}
+.about p{
+    color: white;
+}
+.features2{
+    width: 80%;
+    display: grid;
+    margin-left: 70px;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+}
+.card3{
+    background-color: #1f2937;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+.card3 h5{
+    font-size: 18px;
+    color: white;
+    font-weight: bold;
+}
+.card3 p{
+    color: #d1d5db;
+    line-height: 1.;
+}
+.card4{
+    text-align: center;
+    margin-top: 50px;
+}
+.about2 h6{
+    color: white;
+    font-size: 25px;
+}
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    width: 80%;
+    margin: auto;
+}
+.items{
+    text-align: center;
+}
+.items img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.items p {
+    margin-top: 10px;
+    color: white;
+}
+.items2{
+    text-align: center;
+    margin: 50px;
+}
+.team h7{
+color: white;
+font-size: 40px;
+}
+.team p {
+    color: white;
+}
+.feedback{
+  display: grid;
+  grid-template-columns: repeat(2,1fr); 
+  gap: 20px; 
+   width: 80%;
+    margin: auto;
+}
+.feed{
+    text-align: center;
+}
+.feed img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.feed p {
+    margin-top: 10px;
+    color: white;
+}
+.stats{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 150px;
+    text-align: center;
+}
+.stat h1{
+    color: #00cfff;
+    font-size: 30px;
+}
+.stat p{
+    margin-top: 10px;
+    font-size: 18px;
+    color: white;
+}
+.tech{
+    text-align: center;
+    margin: 50px;
+}
+.techs h2{
+    color: white;
+    font-size: 30px;
+}
+.techs p{
+    color: white;
+}
+.pro{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+     gap: 20px; 
+   width: 80%;
+    margin: auto;
+}
+.gram img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.gram p {
+    margin-top: 10px;
+    color: white;
+    font-weight: bold;
+}
+.gram ul {
+    color: white;
+}
